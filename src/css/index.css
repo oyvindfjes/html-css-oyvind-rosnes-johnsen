@@ -5,7 +5,7 @@
   background-color: var(--dark-text-color); /*Added due to contrast issues*/
   padding-bottom: 10px;
   position: relative;
-  top: 150px;
+  top: -175px;
 }
 
 .welcome-text {
@@ -29,45 +29,40 @@
   color: var(--dark-text-color);
   font-size: 3em;
   z-index: 1;
-  top: 350px;
-}
-
-#page-content-home {
-  margin-bottom: 310px;
-}
-
-/*Phone*/
-@media (max-width: 600px) {
-.welcome {
-  display: none;
-}
-
-.welcome-text {
-  display: none;
-}
-
-.autumn-favorites-h1 {
   font-size: 1.8rem;
-  top: 20px;
-  left: 0;
-  text-align: center;
+  left: 150px;
+  top: -100px;
   width: 100%;
   padding: 0 1rem;
 }
 
 #page-content-home {
-  margin-bottom: 0px;
-  top: -100px;
+  top: -200px;
   padding-top: 100px;
+  background-color: rgba(255, 255, 255, 0.5);
+
+}
+
+/*Phone*/
+@media (max-width: 600px) {
+.welcome-section {
+  display: none;
+}
+
+#page-content-home {
+  top: 50px;
+}
+.autumn-favorites-h1 {
+top: 150px;
 }
 }
 
 /*Tabblet and small desktop*/
 
 @media (min-width: 601px) and (max-width: 1200px) {
-.welcome {
+.welcome-section {
   font-size: 3.5rem;
-  top: 70px;
+  top: -200px;
 }
 
 .welcome-text {
@@ -77,11 +72,7 @@
 
 .autumn-favorites-h1 {
   font-size: 2.5rem;
-  top: 280px;
+  
   left: 4vw;
-}
-
-#page-content-home {
-  margin-bottom: 250px;
 }
 }
